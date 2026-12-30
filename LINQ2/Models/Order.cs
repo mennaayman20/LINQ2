@@ -1,4 +1,4 @@
-﻿namespace LINQ1.Models
+﻿namespace LINQ2.Models
 {
 	public class Order
 	{

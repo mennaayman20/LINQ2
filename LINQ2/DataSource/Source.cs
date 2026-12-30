@@ -1,6 +1,6 @@
-﻿using LINQ1.Models;
+﻿using LINQ2.Models;
 
-namespace LINQ1.DataSource
+namespace LINQ2.DataSource
 {
 	public static class Source
 	{
